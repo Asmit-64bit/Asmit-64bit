@@ -87,13 +87,11 @@ I enjoy sharpening my problem-solving skills through coding challenges.
 <br/>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Asmit-64bit&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=ff6ec7&icon_color=a5b4fc&text_color=ffffff" alt="Asmit Samanta's GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asmit-64bit&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=ff6ec7&text_color=ffffff" alt="Most-used languages in Asmit Samanta's public repositories" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Asmit-64bit&theme=radical&hide_border=true&background=0f0c29&ring=ff6ec7&fire=ff6ec7&currStreakLabel=a5b4fc" alt="Asmit Samanta's GitHub contribution streak" />
-</p>
+ <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-beta-snowy-84.vercel.app/api?username=Asmit-64bit&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&hide_border=true&title_color=F0A35E&text_color=9198A1&icon_color=F0A35E"/><img src="https://github-readme-stats-beta-snowy-84.vercel.app/api?username=Asmit-64bit&show_icons=true&include_all_commits=true&count_private=true&bg_color=00000000&hide_border=true&title_color=B35900&text_color=59636E&icon_color=B35900" height="160" alt="GitHub stats"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-beta-snowy-84.vercel.app/api/top-langs/?username=Asmit-64bit&layout=compact&langs_count=8&bg_color=00000000&hide_border=true&title_color=F0A35E&text_color=9198A1&icon_color=F0A35E"/><img src="https://github-readme-stats-beta-snowy-84.vercel.app/api/top-langs/?username=Asmit-64bit&layout=compact&langs_count=8&bg_color=00000000&hide_border=true&title_color=B35900&text_color=59636E&icon_color=B35900" height="160" alt="Top languages"/></picture>
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Asmit-64bit&hide_border=true&background=00000000&ring=F0A35E&fire=F0A35E&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=F0A35E&sideLabels=9198A1&dates=9198A1&stroke=30363D"/><img src="https://streak-stats.demolab.com?user=Asmit-64bit&hide_border=true&background=00000000&ring=B35900&fire=B35900&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=B35900&sideLabels=59636E&dates=59636E&stroke=30363D" height="170" alt="GitHub streak"/></picture>
+</div>
 
 </details>
 
