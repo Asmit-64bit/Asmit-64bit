@@ -35,16 +35,6 @@ Escape a 3D psychological horror basement by solving coding challenges. The game
 
 **[Play Basement Nine →](https://basementnine.vercel.app)**
 
-### LoreMint
-
-[![LoreMint — NFT rarity analysis and AI-generated lore](./assets/project-loremint.svg)](https://loremint-nft.vercel.app)
-
-Turn NFT metadata into rarity scores and AI-generated lore, combining collection analysis with storytelling.
-
-**Built with:** React · Node.js · Alchemy SDK · OpenAI · Gemini · Wagmi
-
-**[Explore LoreMint →](https://loremint-nft.vercel.app)**
-
 ### SkyDome
 
 [![SkyDome — a habit tracker with a growing voxel sky island](./assets/project-skydome.svg)](https://sky-dome.vercel.app/)
